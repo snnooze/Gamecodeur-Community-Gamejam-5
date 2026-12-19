@@ -1,0 +1,684 @@
+{
+  "format": "generic",
+  "version": "1.0",
+  "image": "playerShip1_blue_atlas.png",
+  "size": {
+    "width": 2048,
+    "height": 256
+  },
+  "scale": 1,
+  "frames": [
+    {
+      "filename": "playerShip1_blue",
+      "frame": {
+        "x": 877,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 99,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip1_green",
+      "frame": {
+        "x": 978,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 99,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip1_orange",
+      "frame": {
+        "x": 1079,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 99,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip1_red",
+      "frame": {
+        "x": 1180,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 99,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip2_blue",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip2_green",
+      "frame": {
+        "x": 114,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip2_orange",
+      "frame": {
+        "x": 228,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip2_red",
+      "frame": {
+        "x": 342,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip3_blue",
+      "frame": {
+        "x": 1281,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip3_green",
+      "frame": {
+        "x": 1381,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip3_orange",
+      "frame": {
+        "x": 1481,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 75
+      }
+    },
+    {
+      "filename": "playerShip3_red",
+      "frame": {
+        "x": 1581,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 75
+      }
+    },
+    {
+      "filename": "enemyBlue1",
+      "frame": {
+        "x": 621,
+        "y": 86,
+        "w": 93,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlue2",
+      "frame": {
+        "x": 456,
+        "y": 0,
+        "w": 104,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlue3",
+      "frame": {
+        "x": 318,
+        "y": 77,
+        "w": 103,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlue4",
+      "frame": {
+        "x": 190,
+        "y": 163,
+        "w": 82,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 82,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 82,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlue5",
+      "frame": {
+        "x": 1681,
+        "y": 0,
+        "w": 97,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 97,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyGreen1",
+      "frame": {
+        "x": 716,
+        "y": 86,
+        "w": 93,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyGreen2",
+      "frame": {
+        "x": 0,
+        "y": 77,
+        "w": 104,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyGreen3",
+      "frame": {
+        "x": 562,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyGreen4",
+      "frame": {
+        "x": 274,
+        "y": 163,
+        "w": 82,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 82,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 82,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyGreen5",
+      "frame": {
+        "x": 877,
+        "y": 77,
+        "w": 97,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 97,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyRed1",
+      "frame": {
+        "x": 0,
+        "y": 163,
+        "w": 93,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyRed2",
+      "frame": {
+        "x": 106,
+        "y": 77,
+        "w": 104,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyRed3",
+      "frame": {
+        "x": 667,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyRed4",
+      "frame": {
+        "x": 976,
+        "y": 77,
+        "w": 82,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 82,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 82,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyRed5",
+      "frame": {
+        "x": 423,
+        "y": 86,
+        "w": 97,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 97,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlack1",
+      "frame": {
+        "x": 95,
+        "y": 163,
+        "w": 93,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlack2",
+      "frame": {
+        "x": 212,
+        "y": 77,
+        "w": 104,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlack3",
+      "frame": {
+        "x": 772,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlack4",
+      "frame": {
+        "x": 1060,
+        "y": 77,
+        "w": 82,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 82,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 82,
+        "h": 84
+      }
+    },
+    {
+      "filename": "enemyBlack5",
+      "frame": {
+        "x": 522,
+        "y": 86,
+        "w": 97,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 97,
+        "h": 84
+      }
+    }
+  ]
+}
