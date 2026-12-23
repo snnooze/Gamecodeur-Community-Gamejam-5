@@ -86,7 +86,8 @@ FetchContent_MakeAvailable(json)
 add_executable(shooter
     main.cpp
     src/Game.cpp
-    src/Start_menu.cpp   
+    src/Start_menu.cpp
+    src/Level.cpp   
 )
 
 target_include_directories(shooter PRIVATE ${CMAKE_SOURCE_DIR}/includes)

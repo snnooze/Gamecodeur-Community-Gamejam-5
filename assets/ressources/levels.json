@@ -1,0 +1,32 @@
+{
+    "nb_levels" : 3,
+    "levels" :[ 
+    {
+	"id_level" : 1,
+	"presentation_txt" : "Bonjour, \nl'Empereur DAVID Ier à besoin de vos services,\nvous allez devoir livrer des colis diplomatiques de la plus haute importance dans des zones reculées mais dangereuses de la galaxie.\n Voici le colis pour votre première livraison ainsi qu'un vaisseau,\n prenez en soin nous ne vous en fourniront pas d'autre...",
+	"objectif_ennemis" : 10,
+	"objectif_meteors" : 5,
+	"timer_waves" : 60,
+	"recompense" : 500,
+	"nb_bonus" : 5
+    },
+    {
+	"id_level" : 2,
+	"presentation_txt" : "Texte niveau 2",
+	"objectif_ennemis" : 20,
+	"objectif_meteors" : 15,
+	"timer_waves" : 50,
+	"recompense" : 1500,
+	"nb_bonus" : 4
+    },
+    {
+	"id_level" : 3,
+	"presentation_txt" : "texte niveau 3",
+	"objectif_ennemis" : 30,
+	"objectif_meteors" : 20,
+	"timer_waves" : 40,
+	"recompense" : 2500,
+	"nb_bonus" : 3
+    }
+    ]    
+}

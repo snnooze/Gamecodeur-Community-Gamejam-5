@@ -47,6 +47,8 @@ Game::Game()
         return;
     }
     
+    SDL_SetRenderDrawBlendMode(mRenderer, SDL_BLENDMODE_BLEND);
+    
     SDL_SetRenderVSync(mRenderer, 1);
     //Initialisation de la graine random
     SDL_srand(SDL_GetPerformanceCounter());
@@ -82,15 +84,25 @@ void Game::manageEvents()
                     {
                         case SDLK_SPACE:
                         mState = ETAT::IN_GAME;
-                        init();
+                        mGameState = IN_GAME_STATE::BEFORE_LEVEL;
                         break;
                         default : 
                         break;
                     }
                 break;
                 case ETAT::IN_GAME:
-                break;
-                case ETAT::END_LEVEL:
+                    switch(mGameState)
+                    {
+                        case IN_GAME_STATE::BEFORE_LEVEL:
+                        break;
+                        case IN_GAME_STATE::LEVEL:
+                        break;
+                        case IN_GAME_STATE::END_LEVEL:
+                        break;
+                        default:
+                        break;
+                    }
+
                 break;
                 case ETAT::END_GAME:
                 break;
@@ -105,13 +117,6 @@ void Game::manageEvents()
             break;
         }
     }
-}
-
-void Game::init()
-{
-    //Set des valeurs initales
-    
-    //Lancement
 }
 
 void Game::getDt()
@@ -155,8 +160,20 @@ void Game::update()
         break;
         case ETAT::IN_GAME:
         break;
-        case ETAT::END_LEVEL:
-        break;
+        switch(mGameState)
+        {
+            case IN_GAME_STATE::BEFORE_LEVEL:
+                mLevel.updateMissionScreen(mDelta);
+            break;
+            case IN_GAME_STATE::LEVEL:
+                mLevel.updatePlayLevel(mDelta);
+            break;
+            case IN_GAME_STATE::END_LEVEL:
+                mLevel.updateEndScreen(mDelta);
+            break;
+            default:
+            break;
+        }
         case ETAT::END_GAME:
         break;
         case ETAT::PAUSE:
@@ -199,6 +216,8 @@ void Game::loadAllRessources()
     
     //Charge les audios
     
+    
+    mLevel.loadLevelAssets(mRenderer);
     // SDL_LogInfo(SDL_LOG_CATEGORY_APPLICATION, "FIN LOAD RESSOURCES --");
 }
 
@@ -229,8 +248,20 @@ void Game::render()
         }
         break;
         case ETAT::IN_GAME:
-        break;
-        case ETAT::END_LEVEL:
+            switch(mGameState)
+            {
+                case IN_GAME_STATE::BEFORE_LEVEL:
+                    mLevel.renderMissionScreen();
+                break;
+                case IN_GAME_STATE::LEVEL:
+                    mLevel.renderPlayLevel();
+                break;
+                case IN_GAME_STATE::END_LEVEL:
+                    mLevel.renderEndscreen();
+                break;
+                default:
+                break;
+            }
         break;
         case ETAT::END_GAME:
         break;

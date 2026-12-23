@@ -8,6 +8,7 @@
     #include "Definitions.hpp"
     #include "Constantes.hpp"
     #include "Start_menu.hpp"
+    #include "Level.hpp"
 
 class Game{
     
@@ -17,6 +18,7 @@ class Game{
         bool mloop = true;
         SDL_Event mE;
         int mState = ETAT::LOADING;
+        int mGameState = IN_GAME_STATE::BEFORE_LEVEL;
         std::string mChargement = "";
         //Variables delta time
         double mFrequence = 0;
@@ -31,6 +33,9 @@ class Game{
         
         //Menu de démarrage
         Start_menu mStartMenu;
+        
+        //Le Game
+        Level mLevel;
     
     public : 
         Game();
